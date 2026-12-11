@@ -7,14 +7,14 @@ name = "Nicolium"
 description.en = "Mastodon-compatible social media front-end"
 description.fr = "Mastodon-social compatible moyen front-end"
 
-version = "1.0.0~ynh1"
+version = "2026.12.09~ynh1"
 
 maintainers = ["trendless"]
 
 [upstream]
 license = "AGPL-3.0-or-later"
 demo = "https://web.nicolium.app/"
-code = "https://codeberg.org/mkljczk/nicolium"
+code = "https://codeberg.org/nicolium/nicolium"
 
 # cpe = "???"
 
@@ -46,9 +46,9 @@ ram.runtime = "50M"
     [resources.sources]
 
     	[resources.sources.main]
-    	url = "https://codeberg.org/nicolium/nicolium/archive/v1.0.0.tar.gz"
-    	sha256 = "60a578d9acf9659812616a1915c803f9429158bd4559afd8aa358c81de4ad679"
-    	#autoupdate.strategy = "latest_forgejo_release"
+    	url = "https://codeberg.org/nicolium/nicolium/archive/00b3a7d46d42722ec266f3c269c7ee9712619aad.tar.gz"
+    	sha256 = "f31386852a7a57d6e9f639699cfd72bd598c5a1e0667f46e592e751593c784dd"
+    	autoupdate.strategy = "latest_forgejo_commit"
 
     [resources.system_user]
 
